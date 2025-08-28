@@ -1,0 +1,8 @@
+Average Hourly Traffic Pattern per Junction
+This plot reveals the daily rhythm of the city's traffic.
+
+Morning & Evening Peaks: All junctions show two distinct peaks: a morning rush hour around 8:00–10:00 AM and an evening rush hour around 5:00–7:00 PM.
+
+Off-Peak Hours: Traffic is significantly lower during the early morning hours (2:00–4:00 AM).
+
+Junction Differences: While all junctions follow a similar pattern, the volume of the peaks differs, with Junction 1 showing the highest peaks.

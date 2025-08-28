@@ -1,0 +1,15 @@
+venv/
+
+datasets/
+data/
+
+runs/
+*.pt  # This will specifically ignore all PyTorch model files
+
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
+
+__pycache__/
+*.py[cod]
+*.log

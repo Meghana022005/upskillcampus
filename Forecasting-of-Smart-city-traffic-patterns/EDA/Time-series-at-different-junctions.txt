@@ -1,0 +1,8 @@
+Time Series of Traffic at Different Junctions
+This plot shows the overall traffic volume from 2015 to 2017.
+
+Upward Trend: There is a clear increasing trend in traffic volume across all junctions over the years. This is valuable information for long-term infrastructure planning.
+
+Junction Volume: Junction 1 consistently has the highest traffic, while Junction 4 has the lowest. This helps in prioritizing which junctions might need immediate attention.
+
+Seasonality: We can see regular peaks and valleys, indicating seasonal or monthly patterns, which we will investigate further.

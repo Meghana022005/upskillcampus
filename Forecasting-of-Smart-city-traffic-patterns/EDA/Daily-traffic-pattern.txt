@@ -1,0 +1,5 @@
+This plot shows how traffic varies throughout the week.
+
+Weekday vs. Weekend: For most junctions, there is a noticeable drop in traffic during the weekend (Saturday and Sunday) compared to weekdays.
+
+Busiest Weekday: Fridays appear to be the busiest day of the week, likely due to people commuting for weekend activities.
